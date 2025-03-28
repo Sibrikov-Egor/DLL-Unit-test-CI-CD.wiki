@@ -12,7 +12,8 @@ TimeIntervalLibrary — это библиотека для работы с вр�
 ## Установка
 1. Склонируйте репозиторий:
 bash
-  git clone [https://github.com/ваш_логин/TimeIntervalLibrary.git] (https://github.com/Sibrikov-Egor/DLL-Unit-test-CI-CD.git)
+  git clone [https://github.com/ваш_логин/TimeIntervalLibrary.git] [https://github.com/Sibrikov-Egor/DLL-Unit-test-CI-CD.git][1]
+  [1]: https://skillbox.ru/media "Всплывающая подсказка"
 2. Откройте проект в Visual Studio.
 
 3. Добавьте ссылку на проект TimeIntervalLibrary в вашем проекте.

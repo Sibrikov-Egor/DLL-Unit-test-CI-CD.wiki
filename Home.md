@@ -12,9 +12,7 @@ TimeIntervalLibrary — это библиотека для работы с вр�
 ## Установка
 1. Склонируйте репозиторий:
 bash
-  git clone [https://github.com/ваш_логин/TimeIntervalLibrary.git] (https://github.com/Sibrikov-Egor/DLL-Unit-test-CI-CD.git)[1]
- [1]
- [1]: https://skillbox.ru/media "Всплывающая подсказка"
+  git clone [https://github.com/ваш_логин/TimeIntervalLibrary.git] (https://github.com/Sibrikov-Egor/DLL-Unit-test-CI-CD.git)
 2. Откройте проект в Visual Studio.
 
 3. Добавьте ссылку на проект TimeIntervalLibrary в вашем проекте.
@@ -22,7 +20,7 @@ bash
 ## Использование
 Для использования библиотеки необходимо создать экземпляр класса TimeInterval и использовать его методы.
 Пример:
- csharp
+ ```csharp
  using TimeIntervalLibrary;
 
  var interval1 = new TimeInterval(1, 30, 0); // 1 час 30 минут
@@ -30,6 +28,7 @@ bash
 
  interval1.Add(interval2);
  Console.WriteLine(interval1); // Вывод: 02:15:00
+ ```
 # Запуск тестов и CI/CD
 
 ## Запуск тестов

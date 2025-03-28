@@ -20,7 +20,7 @@ bash
 ## Использование
 Для использования библиотеки необходимо создать экземпляр класса TimeInterval и использовать его методы.
 Пример:
-'''csharp
+```csharp
 using TimeIntervalLibrary;
 
 var interval1 = new TimeInterval(1, 30, 0); // 1 час 30 минут
